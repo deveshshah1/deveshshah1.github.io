@@ -43,6 +43,22 @@
       url       = {https://openreview.net/forum?id=Uq6zOVUlKKo}
     }
 
+- title: "Critical Mass: Structure-Disjoint Splits Drift With the Libraries They Are Built On"
+  authors: "Oga, Tomo; Shah, Devesh; et al."
+  venue: "NeurIPS Workshop on AI Data Readiness for Scientific Discovery (<b>NeurIPS AIDaR</b>), 2026"
+  image: critical-mass.jpg
+  links:
+    - label: PDF
+      url: https://arxiv.org/abs/2610.12694
+  bibtex: |
+    @inproceedings{oga2026critical,
+      title     = {Critical Mass: Structure-Disjoint Splits Drift With the Libraries They Are Built On},
+      author    = {Tomo Oga and Devesh Shah and Cailum M. K. Stienstra and Gabriel Asher and Antonio H. de O. Fonseca and Niall O'Connor and Michael Widrich},
+      booktitle = {AI Data Readiness for Scientific Discovery NeurIPS 2026 Workshop},
+      year      = {2026},
+      url       = {https://arxiv.org/abs/2610.12694}
+    }
+
 - title: "Multi-Objective Evolutionary Design of Microstructures using Diffusion Autoencoders"
   authors: "Suresh, Anirudh; Shah, Devesh; et al."
   venue: "NeurIPS Workshop on AI for Accelerated Materials Design (<b>NeurIPS AI4Mat</b>), 2023"
@@ -137,19 +153,18 @@
       doi     = {10.1109/JSEN.2025.3550455}
     }
 
-- title: "A Scalable Approach to Absolute Quantitation in Metabolomics"
-  authors: "Ferro, Luke S.; et al."
-  venue: "bioRxiv preprint 2024.09.09.609906, 2024"
-  image: metabolomics-quantitation.jpg
+- title: "LLMs Depend on Specialist Tools for Out-of-Distribution Generalization in MS/MS Structural Elucidation"
+  authors: "Asher, Gabriel; et al."
+  venue: "NeurIPS Workshop on ML4Molecules: Agentic Systems for Molecular Sciences (<b>NeurIPS ML4Molecules</b>), 2026"
+  image: llms-specialist-tools.jpg
   links:
     - label: PDF
-      url: https://www.biorxiv.org/content/10.1101/2024.09.09.609906v1
+      url: https://arxiv.org/abs/2611.03308
   bibtex: |
-    @article{ferro2024scalable,
-      title   = {A Scalable Approach to Absolute Quantitation in Metabolomics},
-      author  = {Luke S. Ferro and Alan Y. L. Wong and Jack Howland and Ana S. H. Costa and Jefferson G. Pruyne and Devesh Shah and Joshua D. Lauterbach and Steven B. Hooper and Mimoun Cadosch Delmar and Jack Geremia and Timothy Kassis and Naama Kanarek and Jennifer M. Campbell},
-      journal = {bioRxiv},
-      year    = {2024},
-      month   = sep,
-      doi     = {10.1101/2024.09.09.609906}
+    @inproceedings{asher2026llms,
+      title     = {LLMs Depend on Specialist Tools for Out-of-Distribution Generalization in MS/MS Structural Elucidation},
+      author    = {Gabriel Asher and Cailum M. K. Stienstra and Tomo Oga and Devesh Shah and Antonio H. de O. Fonseca and Niall O'Connor and Michael Widrich},
+      booktitle = {ML4Molecules: Agentic Systems for Molecular Sciences NeurIPS 2026 Workshop},
+      year      = {2026},
+      url       = {https://arxiv.org/abs/2611.03308}
     }
