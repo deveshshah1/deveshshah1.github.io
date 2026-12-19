@@ -17,7 +17,7 @@ highlights:
 
   - title: "Generative AI for materials discovery"
     org: "Ford"
-    description: "A closed-loop platform pairing GANs with latent space optimization and process-structure models to propose new microstructures for new polymers, using differentiable augmentation for training with limited data."
+    description: "A closed-loop platform pairing GANs with latent space optimization and process-structure models to propose microstructures for new polymers, using differentiable augmentation for training with limited data."
     links:
       - label: NeurIPS Workshop Spotlight
         url: https://openreview.net/pdf?id=Uq6zOVUlKKo
@@ -32,7 +32,7 @@ roles:
     role: "Senior Machine Learning Scientist"
     location: "New York, NY (Remote)"
     dates: "Apr 2024 – Present"
-    summary: "Lead foundation model research across software, ML engineering, and chemistry teams, from architecture design and pretraining through integration and customer deployment. Grew the research team from 3 to 8 through Series A, designing the hiring process and reporting to the CTO."
+    summary: "Led foundation model development across research, software, ML engineering, and chemistry teams, from architecture design and pretraining through integration and customer deployment. Grew the research team from 3 to 8 through Series A, designing the hiring process and reporting to the CTO."
 
   - org: "Matterworks"
     logo: matterworks.png
