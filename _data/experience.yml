@@ -17,7 +17,7 @@ highlights:
 
   - title: "Generative AI for materials discovery"
     org: "Ford"
-    description: "A closed-loop platform pairing GANs with latent space optimization and process-structure models to propose new microstructures for new polymers, using differential augmentation for training with limited data."
+    description: "A closed-loop platform pairing GANs with latent space optimization and process-structure models to propose new microstructures for new polymers, using differentiable augmentation for training with limited data."
     links:
       - label: NeurIPS Workshop Spotlight
         url: https://openreview.net/pdf?id=Uq6zOVUlKKo
