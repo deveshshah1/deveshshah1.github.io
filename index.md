@@ -9,11 +9,10 @@ I have always been drawn to hard problems in STEM. I started out as a chemical e
 
 My key research interests include:
 
-- *Foundation models for scientific data:* Multimodal pretraining over spectra, molecules, and structure, and understanding when those representations transfer across tasks.
-- *World models:* Learned simulators of physical and chemical systems that are accurate enough to design against, rather than simply predict with.
-- *Grounding models in physics:* Incorporating physical laws into model architectures and training objectives, and understanding when doing so actually helps.
-- *Automated discovery loops:* Closing the loop between generative models, simulation, and experiment so that systems can propose and test their own candidates.
-- *Machine learning for engineering and hardware:* Applying modern ML methods to process, mechanical, and hardware problems where classical modeling still dominates.
+- *Foundation and world models for science and engineering:* Multimodal pretraining over spectra, molecules, and structure, and models that learn how an environment behaves well enough to plan and act within it, from materials simulation to robot control.
+- *Grounding models in physics:* Building physical laws into model architectures and training objectives, and knowing when that actually helps.
+- *The AI scientist:* Closing the loop between generative models, simulation, and experiment so that systems can propose and test their own hypotheses.
+- *Machine learning for engineering and hardware:* Applying modern ML to problems still dominated by classical methods, from process and mechanical engineering to quantum computing.
 
 Above all, I am motivated by difficult problems with the potential for positive impact, and by the opportunity to learn something new along the way. My diverse background across various disciplines has made me more interested in the problem than the domain itself. Chemistry, biology, physics, robotics, or something I have not worked in before — if the problem is interesting, I am interested.
 
