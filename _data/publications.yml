@@ -59,6 +59,26 @@
       url       = {https://arxiv.org/abs/2610.12694}
     }
 
+- title: "ISETHDR: A Physics-Based Synthetic Radiance Dataset for High Dynamic Range Driving Scenes"
+  authors: "Liu, Zhenyi; Shah, Devesh; et al."
+  venue: "IEEE Sensors Journal (<b>IEEE Sensors</b>), vol. 25, no. 9, 2025"
+  image: isethdr.jpg
+  links:
+    - label: PDF
+      url: https://ieeexplore.ieee.org/document/10930435
+  bibtex: |
+    @article{liu2025isethdr,
+      title   = {ISETHDR: A Physics-Based Synthetic Radiance Dataset for High Dynamic Range Driving Scenes},
+      author  = {Zhenyi Liu and Devesh Shah and Brian A. Wandell},
+      journal = {IEEE Sensors Journal},
+      volume  = {25},
+      number  = {9},
+      pages   = {15261--15269},
+      year    = {2025},
+      month   = may,
+      doi     = {10.1109/JSEN.2025.3550455}
+    }
+
 - title: "Multi-Objective Evolutionary Design of Microstructures using Diffusion Autoencoders"
   authors: "Suresh, Anirudh; Shah, Devesh; et al."
   venue: "NeurIPS Workshop on AI for Accelerated Materials Design (<b>NeurIPS AI4Mat</b>), 2023"
@@ -131,26 +151,6 @@
       archivePrefix = {arXiv},
       primaryClass  = {cs.CV},
       url           = {https://arxiv.org/abs/2303.00983}
-    }
-
-- title: "ISETHDR: A Physics-Based Synthetic Radiance Dataset for High Dynamic Range Driving Scenes"
-  authors: "Liu, Zhenyi; Shah, Devesh; et al."
-  venue: "IEEE Sensors Journal (<b>IEEE Sensors</b>), vol. 25, no. 9, 2025"
-  image: isethdr.jpg
-  links:
-    - label: PDF
-      url: https://ieeexplore.ieee.org/document/10930435
-  bibtex: |
-    @article{liu2025isethdr,
-      title   = {ISETHDR: A Physics-Based Synthetic Radiance Dataset for High Dynamic Range Driving Scenes},
-      author  = {Zhenyi Liu and Devesh Shah and Brian A. Wandell},
-      journal = {IEEE Sensors Journal},
-      volume  = {25},
-      number  = {9},
-      pages   = {15261--15269},
-      year    = {2025},
-      month   = may,
-      doi     = {10.1109/JSEN.2025.3550455}
     }
 
 - title: "LLMs Depend on Specialist Tools for Out-of-Distribution Generalization in MS/MS Structural Elucidation"
